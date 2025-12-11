@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" type="text/css" href="formulário.css">
+    <title>Formulário de cadastro</title>
+</head>
+<body>
+<form action="inicio.html" method="post" enctype="multipart/form-data">
+    <div>
+        <h1 id="t">cadastro</h1>
+        <p id="st">coloque suas informações</p>
+        <br>
+    </div>
+<fieldset id="grupo">
+    <div class="campo">
+        <label for="nome"><strong>Nome</strong></label>
+        <input type="text" name="nome" id="nome" required>
+     </div> <br>
+     <div class="campo">
+        <label for="Sobrenome"><strong>Sobrenome</strong></label>
+        <input type="text" name="Sobrenome" id="Sobrenome" required>
+     </div> <br>
+    <div class="campo">
+        <label for="email"><strong>Email</strong></label>
+        <input type="email" name="email" id="email" required>
+    </div> <br>
+     <div class="campo">
+        <label for="cpf"><strong>CPF</strong></label>
+        <input type="text" name="cpf" id="cpf" required>
+     </div> <br>
+    <div class="campo">
+        <label for="tel"><strong>Telefone</strong></label>
+        <input type="text" name="tel" id="tel" required>
+     </div> <br>
+    <div class="campo">
+        <label for="nome"><strong>Data de nascimento</strong></label>
+         <input type="date" name="validade">
+    </div> <br> <br>
+    <div class="campo">
+        <label><strong>Qual seu genero</strong></label><br>
+        <label>
+            <input type="radio" name="genero" value="femenino" checked   > Femenino
+        </label><br>
+        <label>
+            <input type="radio" name="genero" value="masculino"> Masculino
+        </label><br>
+        <label>
+            <input type="radio" name="genero" value="outro"> Outro
+        </label><br>
+    </div>
+   <fieldset> 
+        <div id="check">
+            <label><strong>Selecione os gêneros de sua prefêrencia</strong></label><br><br>
+            <input type="checkbox" id="livro1" name="livro1" value="romance">
+            <label for="livro1">Romance</label>
+            
+            <input type="checkbox" id="livro2" name="livro2" value="fantasia">
+            <label for="livro2">Fantasia</label>
+            
+            <input type="checkbox" id="livro3" name="livro3" value="Ficção científica">
+            <label for="livro3">Ficção científica</label>
+
+            <input type="checkbox" id="livro4" name="livr4" value="Aventura">
+            <label for="livro4">Aventura</label><br><br>
+
+            <input type="checkbox" id="livro5" name="livro5" value="Terror/Horror">
+            <label for="livro5">Terror/Horror</label>
+
+            <input type="checkbox" id="livro6" name="livro6" value="Suspense/Thriller">
+            <label for="livro6">Suspense/Thriller</label>
+
+            <input type="checkbox" id="livro7" name="livro7" value="Policial/Investigação">
+            <label for="livro7">Policial/Investigação</label><br><br>
+
+            <input type="checkbox" id="livro8" name="livro8" value="Drama">
+            <label for="livro8"> Drama</label>
+
+            <input type="checkbox" id="livro9" name="livro9" value=" Histórico">
+            <label for="livro9"> Histórico</label>
+
+            <input type="checkbox" id="livro10" name="livro10" value="Biografia/Autobiografia">
+            <label for="livro10">Biografia/Autobiografia</label>
+
+            <input type="checkbox" id="livro11" name="livro11" value="Autoajuda">
+            <label for="livro11"> Autoajuda</label><br><br>
+
+            <input type="checkbox" id="livro12" name="livro12" value=" Didático/Acadêmico">
+            <label for="livro12"> Didático/Acadêmico</label>
+
+            <input type="checkbox" id="livro13" name="livro13" value="Religioso/Espiritual">
+            <label for="livro13">Religioso/Espiritual</label>
+
+            <input type="checkbox" id="livro14" name="livro14" value="Infantil/Juvenil">
+            <label for="livro14">Infantil/Juvenil</label><br><br>
+        </div>
+   </fieldset>
+</fieldset id="grupo">
+<button type="submit" name="submit" id="submit">Enviar</button>
+</form>
+</body>
+</html>

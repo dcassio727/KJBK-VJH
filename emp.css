@@ -1,0 +1,24 @@
+.caixa{
+    max-width: 800px;
+    margin: 0 auto;
+    background-color:whitesmoke;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px #000000;
+}
+body{
+    background-color: #f3dbc3;
+    font-family: sans-serif;
+    font-size: 1em;
+    color:black ;
+    margin-top: 2%;
+}
+.tit{
+    font-family: 'Times New Roman', Times, serif;
+     margin-left: 30%; 
+     color:black;
+}
+.ti{
+    font-family: 'Times New Roman', Times, serif;
+     color:black;
+}
